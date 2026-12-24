@@ -1,8 +1,22 @@
-# DriftWatch
+<h1 align="center">
+  <img src="docs/driftwatch-header.svg" alt="DriftWatch owl" width="72" height="72">
+  <br>
+  DriftWatch
+</h1>
 
-[![CI](https://github.com/oleg-volkov-dev/DriftWatch/actions/workflows/ci.yml/badge.svg)](https://github.com/oleg-volkov-dev/DriftWatch/actions/workflows/ci.yml)
-[![Docker Build](https://github.com/oleg-volkov-dev/DriftWatch/actions/workflows/docker-publish.yml/badge.svg)](https://github.com/oleg-volkov-dev/DriftWatch/actions/workflows/docker-publish.yml)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+<p align="center">
+  Detect drift. Evaluate candidates. Promote with confidence.
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/MLOps-local_demo-bda3ff?labelColor=241931" alt="MLOps: local demo">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-bda3ff?labelColor=241931" alt="License: MIT"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/oleg-volkov-dev/DriftWatch/actions/workflows/ci.yml"><img src="https://github.com/oleg-volkov-dev/DriftWatch/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+  <a href="https://github.com/oleg-volkov-dev/DriftWatch/actions/workflows/docker-publish.yml"><img src="https://github.com/oleg-volkov-dev/DriftWatch/actions/workflows/docker-publish.yml/badge.svg" alt="Docker Build"></a>
+</p>
 
 DriftWatch is a local MLOps demo built around synthetic card payments. It detects
 changes in data and model quality, trains a candidate, and promotes it only when
