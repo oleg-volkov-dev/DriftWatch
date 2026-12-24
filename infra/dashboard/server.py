@@ -39,6 +39,10 @@ SERVICE_MATCHES = {
 }
 
 HTML_PATH = ROOT / "dashboard.html"
+BRAND_ASSETS = {
+    "/docs/driftwatch-header.svg": ROOT / "docs" / "driftwatch-header.svg",
+    "/docs/driftwatch-owl.svg": ROOT / "docs" / "driftwatch-owl.svg",
+}
 
 
 class Handler(BaseHTTPRequestHandler):
@@ -46,6 +50,13 @@ class Handler(BaseHTTPRequestHandler):
         path = urlparse(self.path).path
         if path in ("/", ""):
             self._html()
+        elif path in BRAND_ASSETS:
+            body = BRAND_ASSETS[path].read_bytes()
+            self.send_response(200)
+            self.send_header("Content-Type", "image/svg+xml")
+            self.send_header("Content-Length", str(len(body)))
+            self.end_headers()
+            self.wfile.write(body)
         elif path == "/api/status":
             self._status()
         elif path == "/api/health":
